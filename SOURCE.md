@@ -20,6 +20,12 @@
 6. 第 4 章：解剖 ReAct 循环
    - <https://datawhalechina.github.io/mini-workbuddy/04-%E8%A7%A3%E5%89%96ReAct%E5%BE%AA%E7%8E%AF.html>
 
+7. 第 5 章：装进一个工作区（LocalWorkspace）
+   - <https://datawhalechina.github.io/mini-workbuddy/05-%E8%A3%85%E8%BF%9B%E4%B8%80%E4%B8%AA%E5%B7%A5%E4%BD%9C%E5%8C%BA.html>
+
+8. 第 6 章：工具不够用就自己造
+   - <https://datawhalechina.github.io/mini-workbuddy/06-%E5%B7%A5%E5%85%B7%E4%B8%8D%E5%A4%9F%E7%94%A8%E5%B0%B1%E8%87%AA%E5%B7%B1%E9%80%A0.html>
+
 ## 框架与模型资料
 
 1. AgentScope 2.0 官方文档
