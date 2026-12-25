@@ -26,6 +26,15 @@
 8. 第 6 章：工具不够用就自己造
    - <https://datawhalechina.github.io/mini-workbuddy/06-%E5%B7%A5%E5%85%B7%E4%B8%8D%E5%A4%9F%E7%94%A8%E5%B0%B1%E8%87%AA%E5%B7%B1%E9%80%A0.html>
 
+9. 第 7 章：别让它乱删东西（权限模式与确认）
+   - <https://datawhalechina.github.io/mini-workbuddy/07-%E5%88%AB%E8%AE%A9%E5%AE%83%E4%B9%B1%E5%88%A0%E4%B8%9C%E8%A5%BF.html>
+
+10. 第 8 章：别乱猜，先问一句（结构化方案与确认）
+    - <https://datawhalechina.github.io/mini-workbuddy/08-%E5%88%AB%E4%B9%B1%E7%8C%9C%E5%85%88%E9%97%AE%E4%B8%80%E5%8F%A5.html>
+
+11. 第 9 章：会话要活下去（AgentState 与存储）
+    - <https://datawhalechina.github.io/mini-workbuddy/09-%E4%BC%9A%E8%AF%9D%E8%A6%81%E6%B4%BB%E4%B8%8B%E5%8E%BB.html>
+
 ## 框架与模型资料
 
 1. AgentScope 2.0 官方文档
