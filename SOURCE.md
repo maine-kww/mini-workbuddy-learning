@@ -35,6 +35,21 @@
 11. 第 9 章：会话要活下去（AgentState 与存储）
     - <https://datawhalechina.github.io/mini-workbuddy/09-%E4%BC%9A%E8%AF%9D%E8%A6%81%E6%B4%BB%E4%B8%8B%E5%8E%BB.html>
 
+12. 第 10 章：后端把事件流出去（SSE）
+    - <https://datawhalechina.github.io/mini-workbuddy/10-%E5%90%8E%E7%AB%AF%E6%8A%8A%E4%BA%8B%E4%BB%B6%E6%B5%81%E5%87%BA%E5%8E%BB.html>
+
+13. 第 11 章：前端把事件拼成界面
+    - <https://datawhalechina.github.io/mini-workbuddy/11-%E5%89%8D%E7%AB%AF%E6%8A%8A%E4%BA%8B%E4%BB%B6%E6%8B%BC%E6%88%90%E7%95%8C%E9%9D%A2.html>
+
+14. 第 12 章：交互闭环（确认、提问与中断）
+    - <https://datawhalechina.github.io/mini-workbuddy/12-%E4%BA%A4%E4%BA%92%E9%97%AD%E7%8E%AF.html>
+
+15. 第 13 章：日志、成本与可观测
+    - <https://datawhalechina.github.io/mini-workbuddy/13-%E6%97%A5%E5%BF%97%E6%88%90%E6%9C%AC%E4%B8%8E%E5%8F%AF%E8%A7%82%E6%B5%8B.html>
+
+16. 第 14 章：毕业设计（六项自检）
+    - <https://datawhalechina.github.io/mini-workbuddy/14-%E6%AF%95%E4%B8%9A%E8%AE%BE%E8%AE%A1.html>
+
 ## 框架与模型资料
 
 1. AgentScope 2.0 官方文档
